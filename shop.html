@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Shop All | Kāshur Dukan</title>
+  <meta name="description"
+    content="Browse all twelve Kāshur Dukan products — Kashmiri walnuts, Mamra almonds, Pampore saffron, dried fruit, gift boxes and handmade handicrafts.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="shortcut icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="apple-touch-icon" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Jost:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+
+<body data-page="shop">
+
+  <main id="main">
+
+    <!-- Page hero -->
+    <div class="page-hero page-hero--center">
+      <div class="container page-hero-inner">
+        <div>
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a>
+            <span class="sep" aria-hidden="true">/</span>
+            <span>Shop</span>
+          </nav>
+          <h1>Shop the <em>harvest</em></h1>
+          <p class="lead">Twelve carefully chosen products from the valley — orchard fruit, Pampore saffron, festive gift
+            boxes and handmade crafts, all shipped fresh from Kashmir.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Collection -->
+    <section id="shop">
+      <div class="container">
+        <div class="shop-toolbar" data-reveal>
+          <div class="filters" id="filters" role="group" aria-label="Filter products by category"></div>
+          <span class="filter-meta"><b data-result-count>12 products</b> · Free delivery over ₹999</span>
+        </div>
+
+        <div class="grid" id="productGrid" data-product-grid data-filterable></div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section>
+      <div class="container">
+        <div class="cta-band" data-reveal>
+          <div>
+            <h2>Not sure where to start?</h2>
+            <p>Tell us what you love and we'll build a box for you — message us on WhatsApp and we'll take it from
+              there.</p>
+          </div>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="contact.html">
+              Talk to us
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14" />
+                <path d="m13 6 6 6-6 6" />
+              </svg>
+            </a>
+            <a class="btn btn-ghost" href="story.html">Our story</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script defer src="assets/js/config.js"></script>
+  <script defer src="assets/js/layout.js"></script>
+  <script defer src="assets/js/cart.js"></script>
+  <script defer src="assets/js/shop.js"></script>
+  <script defer src="assets/js/forms.js"></script>
+</body>
+
+</html>

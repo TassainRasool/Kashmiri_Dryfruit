@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Kashmir Dry Fruits">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7dc9d"/>
+      <stop offset=".5" stop-color="#e5aa3a"/>
+      <stop offset="1" stop-color="#c07b04"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="64" height="64" rx="15" fill="#33200f"/>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="13.5" fill="none" stroke="#5a3e2b" stroke-opacity=".55" stroke-width="1.5"/>
+
+  <!-- walnut body -->
+  <path d="M32 9.5c9.8 0 16.5 8.8 16.5 20C48.5 42.4 41 55 32 55S15.5 42.4 15.5 29.5C15.5 18.3 22.2 9.5 32 9.5Z"
+        fill="url(#gold)"/>
+
+  <!-- seam + shell wrinkles -->
+  <path d="M32 13v38.5" fill="none" stroke="#5a3e2b" stroke-width="2.1" stroke-linecap="round" stroke-opacity=".55"/>
+  <path d="M24.4 25.5c2.4 4.2 2.6 9.4.6 13.8M39.6 25.5c-2.4 4.2-2.6 9.4-.6 13.8"
+        fill="none" stroke="#5a3e2b" stroke-width="1.7" stroke-linecap="round" stroke-opacity=".4"/>
+
+  <!-- highlight -->
+  <ellipse cx="25.5" cy="21" rx="4.4" ry="2.6" fill="#fffdf8" fill-opacity=".35" transform="rotate(-32 25.5 21)"/>
+</svg>
