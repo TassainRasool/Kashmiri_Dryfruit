@@ -30,11 +30,6 @@
           <div class="card-foot">
             <div class="price">${money(product.price)}<small>per ${product.unit}</small></div>
             <button class="add-btn" data-add="${product.id}" aria-label="Add ${product.name} to cart">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
-                aria-hidden="true">
-                <path d="M12 5v14" />
-                <path d="M5 12h14" />
-              </svg>
               Add
             </button>
           </div>
